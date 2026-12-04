@@ -64,5 +64,7 @@ Tools for creating video messages and tutorials without requiring real-time meet
 
 * [Vidyard](https://www.vidyard.com) - Video platform for sales and customer success teams. **Sales focus:** Track viewer engagement (watch time, drop-off points) to gauge prospect interest; integrate with CRM to log video interactions. **Unique feature:** "Chapters" allow creating interactive video experiences with clickable sections—useful for product walkthroughs and training. **Best for:** Personalized sales outreach, customer onboarding, and support responses where video adds value over text.
 
+* [CamSwitch](https://camswitch.app/) - Native macOS screen and multicamera recorder for tutorials and demos. Switch angles live, save each camera separately, and edit the recording on a transcript or timeline. Apple silicon, macOS 26 or later. Seven-day trial followed by a one-time purchase.
+
 ## Contributing
 Please see [CONTRIBUTING.md](CONTRIBUTING.md) for details on how to suggest new tools or improvements to this list.
