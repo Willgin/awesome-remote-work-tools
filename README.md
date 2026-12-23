@@ -57,6 +57,8 @@ Tools for scheduling across time zones and managing distributed team availabilit
 
 * [Clockify](https://clockify.me) - Time tracking with time zone awareness. **Unique aspect:** Each team member can set their own time zone, and reports automatically convert timestamps to viewer's local time. **Often overlooked:** "Breakdown" report shows time spent by project, client, and tag across different time zones—useful for billing international clients. **Free tier:** Unlimited users and projects with basic reporting; paid tiers add invoicing, billing rates, and advanced analytics.
 
+* [Overlap Almanac](https://overlap-almanac.burts.ai/) - Compare working hours, public holidays and clock changes across cities.
+
 ## Async Video and Screen Recording
 Tools for creating video messages and tutorials without requiring real-time meetings.
 
